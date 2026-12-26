@@ -4,7 +4,7 @@
 export const PREROLL_CONFIG = {
     enabled: true,
     autoplay: true,         // iklan diputar otomatis (tanpa suara) saat pemutar muncul; false = harus tekan tombol putar
-    vastUrl: 'https://gregariousstretch.com/dCm_FMz.drGKN/vXZoGSUA/Kewmh9euEZ/UOl/kKP/TJcX1WOsDJMKwOMDT/c_t/NazyUu4QMfz/A/yUMsQK',
+    vastUrl: 'https://spitefulmom.com/dCm-F.zMdcGXN/vZZiGGUT/Xe/ms9SuzZHUFlIkWPDTFcR1GOgDcM/wMMtTEcktINmzbUL4GMMzVAOy/MOQb',
     fetchTimeoutMs: 6000,   // batas waktu mengambil VAST
     startTimeoutMs: 8000,   // batas waktu iklan mulai tayang sebelum dilewati
     cooldownMs: 0           // jeda antar iklan dalam satu sesi (0 = tiap halaman video)
